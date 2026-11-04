@@ -1,6 +1,6 @@
 # 🛠️ BruteVector - GUI-Based Multi-Protocol Brute Forcer
 
-🚀 **BruteVector** is a powerful and beginner-friendly GUI tool designed to perform brute-force attacks on SSH, FTP, and SMB protocols. Whether you're a penetration tester, red teamer, or security enthusiast, this tool helps you audit login surfaces quickly, visually, and responsibly.
+🚀 **BruteVector** is a beginner-friendly GUI tool for **authorized credential testing** on SSH, FTP and SMB, with a built-in targeted wordlist generator. It helps penetration testers and red teamers audit login surfaces quickly and visually during scoped engagements and lab work.
 
 ---
 
@@ -9,7 +9,7 @@
 - 🔐 **Supports 3 protocols**:
   - SSH (via `paramiko`)
   - FTP (via `ftplib`)
-  - SMB (via `smbprotocol`)
+  - SMB (via `pysmb`)
 
 - 🧠 **Smart Wordlist Generator**:
   - Combines first/last names, birthday, special characters, extra words
@@ -100,10 +100,11 @@ BruteVector/
 ## ✅ Requirements
 
 - Python 3.8+
-- Tkinter (pre-installed on most systems)
+- Tkinter (pre-installed on most systems; on Debian/Kali: `sudo apt install python3-tk`)
 - `paramiko` — SSH
 - `pysmb` — SMB
 - `pyperclip` — Copy to clipboard
+- `requests` — HTTP helpers
 
 Install them all with:
 
@@ -123,9 +124,17 @@ pip install -r requirements.txt
 
 ---
 
+## ⚖️ Authorized Use Only
+
+Use this tool only on systems you own or have **written permission** to test, such as a
+signed penetration-testing scope or your own lab. Unauthorized access to computer systems
+is illegal. The author accepts no liability for misuse.
+
+---
+
 ## 📜 License
 
-MIT License © 2025 Omar Tamer
+MIT License © 2025 Omar Tamer — see [LICENSE](LICENSE).
 
 ---
 
@@ -140,6 +149,10 @@ Found a bug or want a new feature? Open an issue or PR!
 
 **Omar Tamer**  
 🔗 GitHub: [github.com/Omar-tamerr](https://github.com/Omar-tamerr)
+
+---
+
+🔗 Website: [omar-tamerr.github.io](https://omar-tamerr.github.io/) · LinkedIn: [Omar Tamer](https://www.linkedin.com/in/omar-tamer-ot/)
 
 ---
 

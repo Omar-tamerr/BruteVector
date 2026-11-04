@@ -1,5 +1,4 @@
-tk
-requests
 paramiko
-smbprotocol
 pysmb
+pyperclip
+requests
